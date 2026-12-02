@@ -102,7 +102,7 @@ id,web_name,team,price
 87,Ajer,Brentford,4.5
 88,Kayode,Brentford,4.5
 89,Henry,Brentford,4.3
-90,Hickey,Brentford,4.5
+90,Hickey,Brentford,4.4
 92,Ji-soo,Brentford,4.4
 93,Schuster,Brentford,4.4
 94,Schade,Brentford,6.0
@@ -154,7 +154,7 @@ id,web_name,team,price
 504,Vuskovic,Brighton,5.4
 594,David,Brighton,5.9
 600,Osman,Brighton,4.9
-605,Yalcouyé,Brighton,4.4
+605,Yalcouyé,Brighton,4.3
 614,Hadjam,Brighton,4.5
 624,Cozier-Duberry,Brighton,5.0
 639,Andrés,Brighton,5.5
@@ -239,7 +239,7 @@ id,web_name,team,price
 199,Benitez,Crystal Palace,4.5
 202,Richards,Crystal Palace,4.9
 203,Canvot,Crystal Palace,4.7
-204,Mitchell,Crystal Palace,4.4
+204,Mitchell,Crystal Palace,4.3
 205,Sosa,Crystal Palace,4.5
 206,Chadi Riad,Crystal Palace,4.3
 207,Mingueza,Crystal Palace,4.2
@@ -305,7 +305,7 @@ id,web_name,team,price
 258,Castagne,Fulham,4.5
 261,Iwobi,Fulham,5.4
 262,Smith Rowe,Fulham,5.2
-263,Kevin,Fulham,5.2
+263,Kevin,Fulham,5.1
 264,Bobb,Fulham,5.5
 265,Berge,Fulham,4.8
 266,Cairney,Fulham,4.9
@@ -389,7 +389,7 @@ id,web_name,team,price
 318,Philogene,Ipswich Town,5.4
 319,Szmodics,Ipswich Town,5.0
 320,Akpom,Ipswich Town,5.0
-321,Walle Egeli,Ipswich Town,4.4
+321,Walle Egeli,Ipswich Town,4.3
 322,Al-Hamadi,Ipswich Town,5.0
 323,McAteer,Ipswich Town,4.3
 324,Mehmeti,Ipswich Town,4.7
@@ -522,7 +522,7 @@ id,web_name,team,price
 425,Fredricson,Man Utd,4.0
 426,B.Fernandes,Man Utd,11.6
 427,Mbeumo,Man Utd,7.7
-428,Cunha,Man Utd,7.8
+428,Cunha,Man Utd,7.7
 429,Rashford,Man Utd,6.8
 430,Mount,Man Utd,5.4
 431,Amad,Man Utd,5.7
@@ -562,7 +562,7 @@ id,web_name,team,price
 466,Neave,Newcastle,4.5
 559,Bamba,Newcastle,4.7
 567,Horníček,Newcastle,5.0
-593,Dedić,Newcastle,4.4
+593,Dedić,Newcastle,4.3
 609,Shahar,Newcastle,4.0
 634,Fernandez-Pardo,Newcastle,5.8
 659,Miley,Newcastle,4.5
@@ -585,7 +585,7 @@ id,web_name,team,price
 477,Abbott,Nott'm Forest,4.0
 478,Netz,Nott'm Forest,4.4
 479,Bindon,Nott'm Forest,4.0
-480,Gibbs-White,Nott'm Forest,7.8
+480,Gibbs-White,Nott'm Forest,7.9
 482,Hudson-Odoi,Nott'm Forest,5.7
 483,Ndoye,Nott'm Forest,5.5
 484,Hutchinson,Nott'm Forest,5.4
@@ -596,7 +596,7 @@ id,web_name,team,price
 489,Yates,Nott'm Forest,4.3
 490,Wood,Nott'm Forest,5.6
 491,Igor Jesus,Nott'm Forest,5.6
-493,Kalimuendo,Nott'm Forest,5.4
+493,Kalimuendo,Nott'm Forest,5.3
 558,Schlager,Nott'm Forest,4.9
 581,Diomande,Nott'm Forest,5.3
 590,Benda,Nott'm Forest,4.5
@@ -638,7 +638,7 @@ id,web_name,team,price
 526,Solanke,Spurs,5.8
 527,Richarlison,Spurs,5.9
 528,Scarlett,Spurs,4.5
-578,Mudryk,Spurs,5.3
+578,Mudryk,Spurs,5.2
 601,Williams-Barnett,Spurs,4.4
 671,Gunter,Spurs,4.0
 501,Danso,Sunderland,5.0
