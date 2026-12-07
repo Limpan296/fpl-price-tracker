@@ -40,7 +40,7 @@ id,web_name,team,price
 39,Nedeljkovic,Aston Villa,4.0
 41,Buendía,Aston Villa,5.7
 44,Bailey,Aston Villa,5.4
-45,McGinn,Aston Villa,5.5
+45,McGinn,Aston Villa,5.4
 46,Barkley,Aston Villa,4.9
 47,Kamara,Aston Villa,5.0
 48,Onana,Aston Villa,4.9
@@ -53,7 +53,7 @@ id,web_name,team,price
 55,Watkins,Aston Villa,7.8
 56,Abraham,Aston Villa,5.5
 160,Garnacho,Aston Villa,5.6
-166,N.Jackson,Aston Villa,7.2
+166,N.Jackson,Aston Villa,7.1
 582,Madjo,Aston Villa,5.3
 596,Ruggeri,Aston Villa,4.3
 597,Suzuki,Aston Villa,5.1
@@ -79,7 +79,7 @@ id,web_name,team,price
 68,Tavernier,Bournemouth,7.0
 69,Scott,Bournemouth,5.9
 70,Kluivert,Bournemouth,5.9
-71,Cook,Bournemouth,4.9
+71,Cook,Bournemouth,4.8
 72,Gannon-Doak,Bournemouth,4.7
 73,Adams,Bournemouth,5.0
 74,Brooks,Bournemouth,4.9
@@ -91,7 +91,7 @@ id,web_name,team,price
 80,Enes Ünal,Bournemouth,5.5
 81,Rodríguez,Bournemouth,6.0
 566,Silva,Bournemouth,5.2
-573,Sanchez,Bournemouth,4.4
+573,Sanchez,Bournemouth,4.3
 608,Jebbison,Bournemouth,4.9
 615,Di Gregorio,Bournemouth,4.5
 82,Kelleher,Brentford,5.0
@@ -104,7 +104,7 @@ id,web_name,team,price
 89,Henry,Brentford,4.3
 90,Hickey,Brentford,4.4
 92,Ji-soo,Brentford,4.4
-93,Schuster,Brentford,4.4
+93,Schuster,Brentford,4.3
 94,Schade,Brentford,5.9
 95,O.Dango,Brentford,6.2
 96,Damsgaard,Brentford,5.2
@@ -118,7 +118,7 @@ id,web_name,team,price
 106,Thiago,Brentford,7.7
 107,Furo,Brentford,4.4
 108,Wilson,Brentford,5.3
-565,M.Sangaré,Brentford,5.3
+565,M.Sangaré,Brentford,5.2
 620,Diouf,Brentford,4.4
 657,Nunes,Brentford,4.5
 660,Fredrick,Brentford,4.0
@@ -414,7 +414,7 @@ id,web_name,team,price
 334,Muharemović,Leeds,5.3
 335,Stach,Leeds,5.9
 336,Okafor,Leeds,5.8
-337,Aaronson,Leeds,5.2
+337,Aaronson,Leeds,5.1
 338,Ampadu,Leeds,5.3
 339,Longstaff,Leeds,4.8
 341,Gnonto,Leeds,5.0
@@ -422,7 +422,7 @@ id,web_name,team,price
 343,James,Leeds,4.9
 344,Gruev,Leeds,5.0
 345,Tanaka,Leeds,4.9
-346,Calvert-Lewin,Leeds,6.2
+346,Calvert-Lewin,Leeds,6.3
 347,Nmecha,Leeds,5.2
 348,Piroe,Leeds,5.0
 349,Mateo Joseph,Leeds,4.4
@@ -450,7 +450,7 @@ id,web_name,team,price
 363,Leoni,Liverpool,3.9
 364,Tsimikas,Liverpool,4.8
 365,Ramsay,Liverpool,4.0
-366,Wirtz,Liverpool,7.9
+366,Wirtz,Liverpool,8.0
 367,Gakpo,Liverpool,7.0
 368,Szoboszlai,Liverpool,6.9
 369,Ngumoha,Liverpool,5.7
@@ -463,7 +463,7 @@ id,web_name,team,price
 376,Bajcetic,Liverpool,5.0
 377,Munoz,Liverpool,6.4
 378,McConnell,Liverpool,4.3
-379,Isak,Liverpool,9.5
+379,Isak,Liverpool,9.4
 380,Ekitiké,Liverpool,7.4
 381,Koumas,Liverpool,4.9
 382,Danns,Liverpool,4.5
@@ -487,7 +487,7 @@ id,web_name,team,price
 396,Vitor Reis,Man City,4.4
 397,Semenyo,Man City,8.1
 398,Foden,Man City,6.8
-399,Cherki,Man City,7.6
+399,Cherki,Man City,7.5
 400,Doku,Man City,7.5
 402,Rodrigo,Man City,6.5
 404,Reijnders,Man City,6.0
@@ -496,7 +496,7 @@ id,web_name,team,price
 408,Phillips,Man City,5.0
 409,Mukasa,Man City,4.5
 410,Monga,Man City,4.9
-411,Haaland,Man City,15.7
+411,Haaland,Man City,15.8
 481,Anderson,Man City,6.2
 587,Rulli,Man City,4.9
 616,Bouaddi,Man City,5.5
@@ -593,7 +593,7 @@ id,web_name,team,price
 484,Hutchinson,Nott'm Forest,5.4
 485,Bakwa,Nott'm Forest,5.5
 486,McAtee,Nott'm Forest,5.5
-487,Dominguez,Nott'm Forest,4.8
+487,Dominguez,Nott'm Forest,4.7
 488,I.Sangaré,Nott'm Forest,4.6
 489,Yates,Nott'm Forest,4.3
 490,Wood,Nott'm Forest,5.6
@@ -607,7 +607,7 @@ id,web_name,team,price
 147,Tosin,Spurs,4.3
 401,Marmoush,Spurs,7.0
 403,Sávio,Spurs,6.4
-455,Tonali,Spurs,5.3
+455,Tonali,Spurs,5.2
 494,Vicario,Spurs,4.5
 495,Austin,Spurs,4.0
 496,Kinsky,Spurs,4.5
