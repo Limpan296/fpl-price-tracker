@@ -2,7 +2,7 @@ id,web_name,team,price
 1,Raya,Arsenal,6.2
 2,Arrizabalaga,Arsenal,4.9
 3,Meslier,Arsenal,4.9
-4,Gabriel,Arsenal,8.2
+4,Gabriel,Arsenal,8.3
 5,J.Timber,Arsenal,6.5
 6,Saliba,Arsenal,5.9
 7,Lewis-Skelly,Arsenal,5.2
@@ -76,7 +76,7 @@ id,web_name,team,price
 65,J.Araujo,Bournemouth,4.4
 66,Soler,Bournemouth,4.0
 67,Rayan,Bournemouth,6.3
-68,Tavernier,Bournemouth,7.0
+68,Tavernier,Bournemouth,6.9
 69,Scott,Bournemouth,5.9
 70,Kluivert,Bournemouth,5.9
 71,Cook,Bournemouth,4.8
@@ -87,7 +87,7 @@ id,web_name,team,price
 76,Tóth.A,Bournemouth,4.8
 77,Adli,Bournemouth,4.8
 78,Kroupi.Jr,Bournemouth,7.3
-79,Evanilson,Bournemouth,6.8
+79,Evanilson,Bournemouth,6.7
 80,Enes Ünal,Bournemouth,5.5
 81,Rodríguez,Bournemouth,6.0
 566,Silva,Bournemouth,5.2
@@ -99,14 +99,14 @@ id,web_name,team,price
 84,Collins,Brentford,5.4
 85,Van den Berg,Brentford,4.9
 86,Lewis-Potter,Brentford,5.6
-87,Ajer,Brentford,4.6
+87,Ajer,Brentford,4.7
 88,Kayode,Brentford,4.5
 89,Henry,Brentford,4.3
 90,Hickey,Brentford,4.4
 92,Ji-soo,Brentford,4.4
 93,Schuster,Brentford,4.3
 94,Schade,Brentford,5.9
-95,O.Dango,Brentford,6.2
+95,O.Dango,Brentford,6.3
 96,Damsgaard,Brentford,5.2
 97,Jensen,Brentford,5.4
 98,Janelt,Brentford,5.0
@@ -139,7 +139,7 @@ id,web_name,team,price
 124,Groß,Brighton,6.3
 125,Georginio,Brighton,5.2
 126,O'Riley,Brighton,5.4
-127,Gomez,Brighton,5.1
+127,Gomez,Brighton,5.0
 128,Buonanotte,Brighton,5.0
 129,Ayari,Brighton,5.4
 130,Wieffer,Brighton,4.8
@@ -198,12 +198,12 @@ id,web_name,team,price
 670,Subuloye,Chelsea,4.0
 91,Pinnock,Coventry City,4.5
 104,Onyeka,Coventry City,4.8
-110,Rushworth,Coventry City,4.5
+110,Rushworth,Coventry City,4.4
 171,Dovin,Coventry City,4.0
 172,Wilson,Coventry City,4.4
-173,Thomas,Coventry City,4.0
+173,Thomas,Coventry City,3.9
 174,Kitching,Coventry City,4.0
-175,van Ewijk,Coventry City,3.9
+175,van Ewijk,Coventry City,3.8
 176,Dasilva,Coventry City,4.0
 177,Kesler-Hayden,Coventry City,3.9
 178,Bidwell,Coventry City,4.0
@@ -257,13 +257,13 @@ id,web_name,team,price
 220,Cardines,Crystal Palace,4.5
 221,Drakes-Thomas,Crystal Palace,4.3
 222,Strand Larsen,Crystal Palace,5.9
-223,Mateta,Crystal Palace,6.3
+223,Mateta,Crystal Palace,6.4
 224,Nketiah,Crystal Palace,5.3
 225,Uche,Crystal Palace,5.0
 241,McNeil,Crystal Palace,5.2
-555,Matthews,Crystal Palace,4.0
+555,Matthews,Crystal Palace,3.9
 577,Tomiyasu,Crystal Palace,4.3
-588,Khalaili,Crystal Palace,5.0
+588,Khalaili,Crystal Palace,4.9
 595,Gozo,Crystal Palace,4.8
 633,Ahanor,Crystal Palace,4.5
 643,Chilwell,Crystal Palace,4.3
@@ -296,7 +296,7 @@ id,web_name,team,price
 654,Graham,Everton,4.4
 676,G. Pickford,Everton,4.0
 250,Leno,Fulham,4.5
-251,Lecomte,Fulham,4.0
+251,Lecomte,Fulham,3.9
 252,McNally,Fulham,4.0
 253,Andersen,Fulham,5.0
 254,Robinson,Fulham,4.3
@@ -324,6 +324,7 @@ id,web_name,team,price
 636,Ángel,Fulham,5.0
 650,Affengruber,Fulham,4.4
 674,Kaiser,Fulham,4.0
+680,Casey,Fulham,4.5
 240,Iroegbunam,Hull City,5.0
 273,Phillips,Hull City,3.9
 274,Butland,Hull City,4.4
@@ -396,7 +397,7 @@ id,web_name,team,price
 324,Mehmeti,Ipswich Town,4.7
 554,Van Oevelen,Ipswich Town,4.5
 562,Maeda,Ipswich Town,5.1
-564,Scherpen,Ipswich Town,4.4
+564,Scherpen,Ipswich Town,4.3
 571,Florentino,Ipswich Town,4.8
 591,Enciso,Ipswich Town,5.5
 592,Ouattara,Ipswich Town,4.0
@@ -413,7 +414,7 @@ id,web_name,team,price
 333,Bornauw,Leeds,4.5
 334,Muharemović,Leeds,5.3
 335,Stach,Leeds,5.9
-336,Okafor,Leeds,5.8
+336,Okafor,Leeds,5.7
 337,Aaronson,Leeds,5.1
 338,Ampadu,Leeds,5.3
 339,Longstaff,Leeds,4.8
@@ -471,6 +472,7 @@ id,web_name,team,price
 579,Araujo,Liverpool,5.5
 627,Barcola,Liverpool,8.0
 678,Chambers,Liverpool,4.0
+682,Ndiaye,Liverpool,4.0
 155,Enzo,Man City,6.8
 237,Ndiaye,Man City,5.6
 384,Donnarumma,Man City,5.4
@@ -505,7 +507,7 @@ id,web_name,team,price
 628,Allan,Man City,6.0
 653,Samba,Man City,4.4
 43,Tielemans,Man Utd,5.6
-131,Baleba,Man Utd,4.9
+131,Baleba,Man Utd,4.8
 162,Andrey Santos,Man Utd,4.6
 325,Darlow,Man Utd,4.4
 412,Lammens,Man Utd,4.7
@@ -522,7 +524,7 @@ id,web_name,team,price
 423,Shaw,Man Utd,4.2
 424,Amass,Man Utd,3.9
 425,Fredricson,Man Utd,4.0
-426,B.Fernandes,Man Utd,11.6
+426,B.Fernandes,Man Utd,11.7
 427,Mbeumo,Man Utd,7.6
 428,Cunha,Man Utd,7.8
 429,Rashford,Man Utd,6.8
@@ -549,7 +551,7 @@ id,web_name,team,price
 449,Hall,Newcastle,5.2
 450,Livramento,Newcastle,4.8
 451,A.Murphy,Newcastle,4.0
-453,Barnes,Newcastle,6.4
+453,Barnes,Newcastle,6.5
 454,Elanga,Newcastle,6.0
 456,J.Ramsey,Newcastle,4.8
 457,J.Murphy,Newcastle,5.9
@@ -557,7 +559,7 @@ id,web_name,team,price
 459,L.Miley,Newcastle,5.5
 460,Willock,Newcastle,5.0
 461,Touré,Newcastle,5.6
-462,Steur,Newcastle,4.7
+462,Steur,Newcastle,4.6
 463,Woltemade,Newcastle,5.9
 464,Wissa,Newcastle,5.8
 465,Osula,Newcastle,5.8
@@ -572,6 +574,7 @@ id,web_name,team,price
 664,Salia,Newcastle,4.5
 665,Mills,Newcastle,4.5
 666,Thompson,Newcastle,4.5
+681,Bernardinho Cá,Newcastle,4.5
 167,Delap,Nott'm Forest,5.3
 201,Muñoz,Nott'm Forest,5.2
 467,Sels,Nott'm Forest,4.9
