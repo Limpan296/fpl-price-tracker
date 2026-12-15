@@ -1,150 +1,163 @@
 Spelare,Lag,Pris,Ägd,Net transfers (GW),EffNet,Score
-Gabriel,Arsenal,8.3,29.4,27545,22242,19.2
-Saliba,Arsenal,5.9,1.1,13745,11099,7.8
-Ødegaard,Arsenal,6.6,15.3,91016,73495,55.1
-Havertz,Arsenal,7.4,5.8,10441,8431,7.9
-Alysson,Aston Villa,5.0,1.8,7541,6089,4.8
-Petrović,Bournemouth,4.5,3.7,5135,4146,4.2
-Hill,Bournemouth,5.9,10.3,92031,74315,28.9
-Tavernier,Bournemouth,6.9,36.7,21862,17653,26.4
-Kluivert,Bournemouth,5.9,1.2,7939,6410,4.8
-Evanilson,Bournemouth,6.7,31.0,55290,44646,42.2
-Silva,Bournemouth,5.2,6.4,11838,9559,8.9
-Kelleher,Brentford,5.0,6.2,18765,15152,12.6
-Lewis-Potter,Brentford,5.6,3.1,56441,45576,31.6
-Kayode,Brentford,4.5,6.6,21924,17703,14.4
-O.Dango,Brentford,6.3,2.3,31937,25789,9.5
-Thiago,Brentford,7.7,7.3,16964,13698,12.1
-Verbruggen,Brighton,4.9,27.5,28259,22819,26.2
-F.Kadıoğlu,Brighton,4.3,1.2,1688,1363,1.4
-De Cuyper,Brighton,5.7,53.3,26252,21198,35.5
-Groß,Brighton,6.3,48.2,45447,36698,43.7
-Gomez,Brighton,5.0,4.2,14087,11375,9.3
-Vuskovic,Brighton,5.5,13.4,39186,31642,26.5
-Rogers,Chelsea,8.0,40.9,63402,51197,50.5
-Colwill,Chelsea,4.8,0.9,4761,3844,2.9
-Palmer,Chelsea,9.5,16.8,12978,10479,13.7
-Neto,Chelsea,6.5,4.3,53098,42876,30.3
-Mateta,Crystal Palace,6.4,2.9,29088,23488,9.0
-Bogle,Leeds,4.9,11.7,17490,14123,14.1
-Justin,Leeds,4.6,3.2,8324,6721,5.8
-Muharemović,Leeds,5.3,12.6,94956,76676,56.2
-Ampadu,Leeds,5.3,0.8,1915,1546,1.4
-Calvert-Lewin,Leeds,6.4,26.5,121606,98196,43.3
-Trafford,Leeds,5.2,10.4,33780,27277,22.3
-Jacquet,Liverpool,5.2,7.8,19045,15378,13.4
-Wirtz,Liverpool,8.0,36.4,39292,31728,35.7
-Araujo,Liverpool,5.5,5.4,10538,8509,7.8
-Enzo,Man City,6.8,4.0,5290,4271,4.4
-Ndiaye,Man City,5.6,4.4,5979,4828,5.0
-Gvardiol,Man City,5.5,17.5,2420,1954,8.3
-Semenyo,Man City,8.1,5.3,1633,1318,3.0
-Doku,Man City,7.4,3.2,6879,5554,5.0
-Haaland,Man City,15.8,77.9,42502,34320,54.0
-Anderson,Man City,6.2,3.5,11450,9245,7.6
-Thiaw,Newcastle,4.9,2.1,7709,6225,5.0
-Hall,Newcastle,5.2,17.6,14291,11539,14.7
-Delap,Nott'm Forest,5.3,1.5,4309,3479,2.9
-Robertson,Spurs,4.3,3.2,1892,1527,2.3
-Hume,Sunderland,4.1,2.0,9144,7383,5.7
-O'Nien,Sunderland,3.9,2.7,8585,6932,5.7
-Raya,Arsenal,6.2,42.6,-12054,-9733,-1.5
-J.Timber,Arsenal,6.5,1.6,-2764,-2231,-9.2
-Calafiori,Arsenal,5.6,40.5,-24873,-20084,-3.3
-White,Arsenal,5.2,3.2,-2227,-1798,-3.7
-Saka,Arsenal,9.4,4.6,-3213,-2594,-2.7
-Rice,Arsenal,7.4,11.8,-8336,-6731,-3.8
-Eze,Arsenal,6.2,1.2,-4713,-3805,-20.8
-Madueke,Arsenal,6.2,0.9,-5016,-4050,-29.6
-Konsa,Arsenal,4.7,19.3,-144283,-116508,-40.2
-Cash,Aston Villa,4.3,3.0,-3375,-2725,-6.0
-McGinn,Aston Villa,5.4,3.8,-11367,-9178,-15.9
-Manzambi,Aston Villa,6.3,8.7,-15435,-12463,-9.5
-N.Jackson,Aston Villa,7.1,31.5,-21739,-17554,-3.7
-Suzuki,Aston Villa,5.1,3.9,-11555,-9330,-15.8
-Forster,Bournemouth,3.9,2.9,-2309,-1864,-4.2
-Ajer,Brentford,4.7,6.1,-21727,-17544,-15.8
-Schade,Brentford,5.8,7.5,-47514,-38367,-33.8
-M.Sangaré,Brentford,5.2,4.6,-2711,-2189,-3.1
-Dunk,Brighton,4.5,1.0,-4219,-3406,-16.0
-Ayari,Brighton,5.3,1.8,-7787,-6288,-23.0
-Yalcouyé,Brighton,4.3,1.5,-5186,-4187,-13.1
-Henderson,Chelsea,4.9,0.9,-2654,-2143,-15.6
-James,Chelsea,5.2,2.9,-1660,-1340,-2.2
-Caicedo,Chelsea,5.3,1.2,-2511,-2027,-9.3
-João Pedro,Chelsea,7.5,22.7,-30486,-24617,-5.2
-Emegha,Chelsea,4.9,1.1,-19712,-15917,-79.2
-Thomas,Coventry City,3.9,6.3,-7223,-5832,-6.1
-van Ewijk,Coventry City,3.8,6.1,-4314,-3483,-3.8
-Dasilva,Coventry City,4.0,1.1,-1733,-1399,-8.4
-Rudoni,Coventry City,5.1,4.6,-7009,-5659,-8.1
-Thomas-Asante,Coventry City,5.0,0.9,-1515,-1223,-8.9
-Mitchell,Crystal Palace,4.3,3.1,-12079,-9753,-17.3
-Hughes,Crystal Palace,4.2,4.8,-3068,-2477,-3.4
-Pickford,Everton,5.5,7.9,-6462,-5218,-4.4
-Tarkowski,Everton,6.1,11.1,-2882,-2327,-1.4
-Mykolenko,Everton,4.5,2.2,-3338,-2695,-8.1
-Dewsbury-Hall,Everton,6.7,7.1,-2020,-1631,-1.5
-Barry,Everton,5.7,11.4,-5787,-4673,-2.7
-Maitland-Niles,Everton,4.4,0.9,-1501,-1212,-8.8
-Leno,Fulham,4.5,3.9,-4874,-3935,-6.6
-Castagne,Fulham,4.5,0.9,-2524,-2038,-14.9
-Iwobi,Fulham,5.4,1.0,-2693,-2174,-14.3
-King,Fulham,5.2,1.4,-13627,-11003,-36.9
-Muniz,Fulham,5.3,1.1,-3704,-2990,-17.9
-Kusi-Asare,Fulham,4.2,3.6,-1515,-1223,-2.2
-Gonzalo,Fulham,5.6,2.2,-3397,-2743,-8.2
-Egan,Hull City,3.9,5.1,-7181,-5798,-7.5
-Ajayi,Hull City,4.2,11.8,-7442,-6009,-3.4
-Giles,Hull City,4.0,1.9,-2856,-2306,-8.0
-Belloumi,Hull City,5.1,7.7,-18314,-14788,-12.7
-Slater,Hull City,4.5,3.7,-3245,-2620,-4.7
-McBurnie,Hull City,5.6,3.5,-3523,-2844,-5.4
-Tzolakis,Hull City,4.7,14.2,-6776,-5471,-2.6
-Mendy,Hull City,4.1,4.3,-1616,-1304,-2.0
-Diop,Ipswich Town,3.8,8.5,-10041,-8108,-6.3
-Palmer,Ipswich Town,3.9,2.9,-2335,-1885,-4.3
-O'Shea,Ipswich Town,3.9,2.4,-3642,-2940,-8.1
-Davis,Ipswich Town,4.0,5.4,-8520,-6879,-8.4
-Emersonn,Ipswich Town,5.3,2.3,-4593,-3708,-10.6
-Walle Egeli,Ipswich Town,4.3,2.1,-2593,-2093,-6.6
-Enciso,Ipswich Town,5.5,1.0,-5113,-4128,-27.1
-Okafor,Leeds,5.7,1.3,-29841,-24096,-87.0
-Virgil,Liverpool,6.5,14.1,-71966,-58112,-22.8
-Gakpo,Liverpool,7.0,4.8,-1650,-1332,-1.8
-Szoboszlai,Liverpool,6.9,17.7,-23304,-18817,-7.1
-Ngumoha,Liverpool,5.7,0.8,-3865,-3120,-25.6
-Isak,Liverpool,9.3,27.2,-152112,-122830,-30.2
-Barcola,Liverpool,8.0,2.6,-10110,-8163,-20.7
-Donnarumma,Man City,5.4,6.4,-3239,-2615,-2.7
-O'Reilly,Man City,6.2,7.5,-5961,-4813,-4.2
-Guéhi,Man City,5.9,11.5,-5211,-4207,-2.4
-Rúben,Man City,5.5,1.7,-1575,-1271,-4.9
-Foden,Man City,6.8,1.5,-2582,-2084,-9.1
-Cherki,Man City,7.5,19.4,-75257,-60770,-20.8
-Lammens,Man Utd,4.7,6.2,-7611,-6145,-6.5
-Maguire,Man Utd,4.5,3.9,-2519,-2034,-3.4
-B.Fernandes,Man Utd,11.7,21.1,-39857,-32184,-10.2
-Mbeumo,Man Utd,7.6,12.5,-31113,-25123,-13.3
-Cunha,Man Utd,7.8,6.5,-33339,-26921,-22.8
-Barnes,Newcastle,6.5,24.4,-10706,-8645,-2.4
-Elanga,Newcastle,6.0,2.2,-5566,-4494,-11.2
-Wissa,Newcastle,5.8,6.1,-10887,-8791,-9.5
-Horníček,Newcastle,5.0,1.3,-1624,-1311,-6.6
-Dedić,Newcastle,4.3,0.8,-2076,-1676,-13.8
-Muñoz,Nott'm Forest,5.2,3.8,-2890,-2333,-4.0
-N.Williams,Nott'm Forest,4.8,4.4,-4182,-3376,-5.1
-Murillo,Nott'm Forest,5.5,2.1,-13714,-11074,-24.8
-Gibbs-White,Nott'm Forest,8.0,16.2,-12697,-10252,-4.2
-Igor Jesus,Nott'm Forest,5.6,1.1,-2437,-1967,-9.8
-Van Hecke,Spurs,5.3,24.3,-29258,-23625,-6.5
-Marmoush,Spurs,7.0,1.7,-3951,-3190,-12.3
-Tonali,Spurs,5.2,1.5,-1624,-1311,-5.7
-Kinsky,Spurs,4.5,17.4,-9183,-7415,-2.8
-Dubravka,Spurs,3.8,13.0,-5833,-4710,-2.4
-Pedro Porro,Spurs,5.3,5.4,-1824,-1472,-1.8
-Kudus,Spurs,6.5,1.7,-3074,-2482,-9.6
-Maddison,Spurs,6.2,1.5,-1671,-1349,-5.9
-Solanke,Spurs,5.8,1.1,-2327,-1879,-11.2
-E.Le Fée,Sunderland,5.6,1.8,-6902,-5573,-14.5
-Xhaka,Sunderland,5.2,1.7,-2793,-2255,-6.2
+Gabriel,Arsenal,8.3,29.6,42694,34475,23.3
+Saliba,Arsenal,5.9,1.2,19238,15534,10.8
+Ødegaard,Arsenal,6.6,15.9,150053,121167,87.1
+Havertz,Arsenal,7.4,5.9,16840,13598,11.4
+Tzolis,Arsenal,6.0,3.4,1893,1528,2.4
+Alysson,Aston Villa,5.0,1.9,11354,9168,6.9
+Petrović,Bournemouth,4.5,3.7,7960,6427,5.8
+Hill,Bournemouth,5.9,10.8,139094,112318,41.8
+Tavernier,Bournemouth,6.9,36.8,34565,27911,33.3
+Kluivert,Bournemouth,5.9,1.2,11150,9003,6.5
+Kroupi.Jr,Bournemouth,7.3,0.8,1550,1251,1.2
+Evanilson,Bournemouth,6.7,31.2,74367,60051,52.5
+Silva,Bournemouth,5.2,6.4,19335,15613,13.0
+Kelleher,Brentford,5.0,6.3,26017,21008,16.5
+Lewis-Potter,Brentford,5.6,3.2,70289,56758,39.1
+Kayode,Brentford,4.5,6.7,30370,24523,19.0
+O.Dango,Brentford,6.3,2.3,40237,32491,11.8
+Thiago,Brentford,7.7,7.3,19973,16128,13.7
+Verbruggen,Brighton,4.9,27.6,37278,30101,31.1
+F.Kadıoğlu,Brighton,4.3,1.2,2509,2026,1.8
+De Cuyper,Brighton,5.7,53.4,38920,31427,42.3
+Groß,Brighton,6.3,48.5,68129,55014,56.1
+Gomez,Brighton,5.0,4.3,21615,17454,13.4
+Vuskovic,Brighton,5.5,13.6,59812,48298,37.6
+Rogers,Chelsea,8.0,41.1,81872,66111,60.5
+Colwill,Chelsea,4.8,0.9,6030,4869,3.6
+Palmer,Chelsea,9.5,16.8,15706,12682,15.2
+Neto,Chelsea,6.5,4.5,65259,52696,36.9
+Mateta,Crystal Palace,6.4,3.0,40679,32848,12.1
+Bogle,Leeds,4.9,11.8,25189,20340,18.3
+Justin,Leeds,4.6,3.3,11005,8886,7.2
+Muharemović,Leeds,5.4,13.0,129638,104682,40.1
+Ampadu,Leeds,5.3,0.8,2445,1974,1.6
+Calvert-Lewin,Leeds,6.4,26.7,140669,113590,48.5
+Trafford,Leeds,5.2,10.5,44066,35583,27.9
+Jacquet,Liverpool,5.2,7.9,26284,21224,17.3
+Wirtz,Liverpool,8.1,36.5,49138,39678,27.8
+Araujo,Liverpool,5.5,5.5,13762,11112,9.6
+Enzo,Man City,6.8,4.1,6142,4959,4.9
+Ndiaye,Man City,5.6,4.4,6875,5551,5.5
+Gvardiol,Man City,5.5,17.5,2891,2334,8.6
+Semenyo,Man City,8.1,5.3,1740,1405,3.1
+Doku,Man City,7.4,3.2,7779,6281,5.5
+Haaland,Man City,15.8,78.0,50927,41123,58.6
+Anderson,Man City,6.2,3.5,13620,10998,8.7
+Thiaw,Newcastle,4.9,2.2,9822,7931,6.2
+Burn,Newcastle,4.8,0.9,1877,1515,1.4
+Hall,Newcastle,5.2,17.6,20418,16487,18.0
+Delap,Nott'm Forest,5.3,1.5,5742,4636,3.7
+Mukiele,Sunderland,5.3,1.6,2217,1790,1.8
+Hume,Sunderland,4.1,2.0,12484,10080,7.5
+O'Nien,Sunderland,3.9,2.7,13127,10600,8.1
+Raya,Arsenal,6.2,42.6,-13196,-10655,-1.7
+J.Timber,Arsenal,6.5,1.6,-3511,-2835,-11.6
+Calafiori,Arsenal,5.6,40.4,-26000,-20995,-3.5
+White,Arsenal,5.2,3.2,-2466,-1991,-4.1
+Saka,Arsenal,9.4,4.6,-4068,-3284,-3.4
+Rice,Arsenal,7.4,11.8,-10140,-8188,-4.6
+Eze,Arsenal,6.2,1.2,-5853,-4726,-25.9
+Madueke,Arsenal,6.2,0.9,-5998,-4843,-35.3
+Konsa,Arsenal,4.6,18.9,-185957,-150160,-52.8
+Cash,Aston Villa,4.3,3.0,-4496,-3630,-8.0
+Buendía,Aston Villa,5.7,0.8,-1708,-1379,-11.3
+McGinn,Aston Villa,5.4,3.8,-14988,-12102,-21.0
+Manzambi,Aston Villa,6.3,8.7,-16742,-13519,-10.3
+N.Jackson,Aston Villa,7.1,31.6,-5645,-4558,-1.0
+Suzuki,Aston Villa,5.1,3.9,-15286,-12343,-20.8
+Forster,Bournemouth,3.9,2.9,-3277,-2646,-6.0
+Ajer,Brentford,4.7,6.0,-29697,-23980,-22.0
+Schade,Brentford,5.8,7.4,-58564,-47290,-42.2
+M.Sangaré,Brentford,5.2,4.6,-3737,-3017,-4.3
+Steele,Brighton,3.8,3.0,-2254,-1820,-4.0
+Dunk,Brighton,4.5,1.0,-5522,-4459,-20.9
+Ayari,Brighton,5.3,1.8,-9991,-8067,-29.5
+Yalcouyé,Brighton,4.3,1.4,-6717,-5423,-18.2
+Henderson,Chelsea,4.9,0.8,-3508,-2832,-23.3
+James,Chelsea,5.2,2.9,-2076,-1676,-2.7
+Caicedo,Chelsea,5.3,1.2,-3829,-3091,-14.1
+João Pedro,Chelsea,7.5,22.6,-39148,-31612,-6.7
+Emegha,Chelsea,4.9,1.1,-25018,-20202,-100.5
+Thomas,Coventry City,3.9,6.3,-9694,-7827,-8.2
+van Ewijk,Coventry City,3.8,6.1,-5917,-4777,-5.2
+Dasilva,Coventry City,4.0,1.1,-2328,-1879,-11.2
+Rudoni,Coventry City,5.1,4.6,-10446,-8435,-12.1
+Thomas-Asante,Coventry City,5.0,0.9,-2239,-1807,-13.2
+Mitchell,Crystal Palace,4.2,3.0,-16080,-12984,-23.7
+Hughes,Crystal Palace,4.2,4.8,-4847,-3913,-5.4
+Pickford,Everton,5.5,7.8,-9086,-7336,-6.2
+Tarkowski,Everton,6.1,11.1,-4486,-3622,-2.2
+Mykolenko,Everton,4.5,2.2,-4727,-3817,-11.4
+Dewsbury-Hall,Everton,6.7,7.1,-5770,-4659,-4.3
+Barry,Everton,5.7,11.3,-14233,-11493,-6.7
+Maitland-Niles,Everton,4.4,0.9,-2023,-1633,-11.9
+Leno,Fulham,4.5,3.9,-6846,-5528,-9.3
+Robinson,Fulham,4.3,1.1,-1947,-1572,-9.4
+Castagne,Fulham,4.5,0.9,-3289,-2655,-19.4
+Iwobi,Fulham,5.4,1.0,-3660,-2955,-19.4
+King,Fulham,5.2,1.4,-17507,-14136,-47.4
+Muniz,Fulham,5.3,1.1,-5309,-4287,-25.6
+Kusi-Asare,Fulham,4.2,3.6,-2665,-2151,-3.9
+Gonzalo,Fulham,5.6,2.2,-4497,-3631,-10.9
+Egan,Hull City,3.9,5.1,-7892,-6372,-8.2
+Giles,Hull City,4.0,1.9,-2873,-2319,-8.0
+Belloumi,Hull City,5.1,7.5,-31615,-25529,-22.5
+Slater,Hull City,4.5,3.7,-4382,-3538,-6.3
+McBurnie,Hull City,5.6,3.4,-8098,-6539,-10.5
+Diop,Ipswich Town,3.8,8.5,-13902,-11225,-8.7
+Palmer,Ipswich Town,3.9,2.9,-3281,-2649,-6.0
+O'Shea,Ipswich Town,3.9,2.4,-4899,-3955,-10.8
+Davis,Ipswich Town,4.0,5.4,-11447,-9243,-11.3
+Emersonn,Ipswich Town,5.3,2.3,-6280,-5071,-14.5
+Walle Egeli,Ipswich Town,4.3,2.1,-3587,-2896,-9.1
+Enciso,Ipswich Town,5.5,1.0,-6849,-5530,-36.3
+Ouattara,Ipswich Town,4.0,1.0,-1681,-1357,-8.9
+Stach,Leeds,5.9,1.3,-1883,-1520,-7.7
+Okafor,Leeds,5.7,1.2,-37347,-30157,-117.9
+A.Becker,Liverpool,5.5,4.9,-1816,-1466,-2.0
+Virgil,Liverpool,6.5,13.9,-93706,-75667,-30.1
+Gakpo,Liverpool,7.0,4.7,-2195,-1772,-2.5
+Szoboszlai,Liverpool,6.9,17.6,-30735,-24818,-9.4
+Ngumoha,Liverpool,5.7,0.8,-4852,-3917,-32.2
+Mac Allister,Liverpool,5.4,1.1,-1575,-1271,-7.6
+Isak,Liverpool,9.3,26.8,-192082,-155106,-38.7
+Barcola,Liverpool,8.0,2.6,-12612,-10184,-25.8
+Donnarumma,Man City,5.4,6.4,-4445,-3589,-3.7
+O'Reilly,Man City,6.2,7.5,-7615,-6149,-5.4
+Guéhi,Man City,5.9,11.5,-7067,-5706,-3.3
+Rúben,Man City,5.5,1.7,-2053,-1657,-6.4
+Foden,Man City,6.8,1.5,-3258,-2630,-11.5
+Cherki,Man City,7.5,19.3,-94073,-75963,-26.2
+Tielemans,Man Utd,5.6,1.1,-1581,-1276,-7.6
+Lammens,Man Utd,4.7,6.1,-10824,-8740,-9.4
+Maguire,Man Utd,4.5,3.9,-3574,-2886,-4.9
+Shaw,Man Utd,4.2,2.8,-1998,-1613,-3.8
+B.Fernandes,Man Utd,11.7,20.9,-58637,-47349,-15.1
+Mbeumo,Man Utd,7.6,12.4,-40728,-32887,-17.6
+Cunha,Man Utd,7.8,6.3,-52172,-42128,-36.7
+Mainoo,Man Utd,5.5,1.0,-1621,-1308,-8.6
+Barnes,Newcastle,6.5,24.3,-21394,-17275,-4.7
+Elanga,Newcastle,6.0,2.2,-7276,-5875,-14.6
+Wissa,Newcastle,5.7,6.1,-13855,-11187,-12.1
+Horníček,Newcastle,5.0,1.3,-2241,-1809,-9.1
+Dedić,Newcastle,4.3,0.8,-2594,-2094,-17.2
+Muñoz,Nott'm Forest,5.2,3.8,-3866,-3121,-5.4
+N.Williams,Nott'm Forest,4.8,4.4,-5640,-4554,-6.8
+Murillo,Nott'm Forest,5.5,2.0,-19152,-15465,-36.3
+Aina,Nott'm Forest,4.1,1.1,-1888,-1524,-9.1
+Gibbs-White,Nott'm Forest,8.0,16.1,-18974,-15321,-6.3
+Igor Jesus,Nott'm Forest,5.6,1.1,-3199,-2583,-12.9
+Van Hecke,Spurs,5.3,23.6,-108618,-87709,-20.7
+Marmoush,Spurs,7.0,1.7,-6659,-5377,-20.8
+Tonali,Spurs,5.2,1.5,-4136,-3339,-12.2
+Kinsky,Spurs,4.5,17.3,-21409,-17287,-6.6
+Dubravka,Spurs,3.8,13.0,-8444,-6818,-3.5
+Senesi,Spurs,5.6,2.7,-2378,-1920,-4.7
+Pedro Porro,Spurs,5.3,5.3,-4915,-3968,-4.9
+Van de Ven,Spurs,5.0,3.7,-3302,-2666,-4.7
+Kudus,Spurs,6.5,1.6,-8041,-6493,-26.7
+Maddison,Spurs,6.2,1.5,-5549,-4480,-19.6
+Solanke,Spurs,5.8,1.1,-4134,-3338,-19.9
+E.Le Fée,Sunderland,5.6,1.8,-9134,-7375,-19.2
+Xhaka,Sunderland,5.2,1.6,-3563,-2877,-8.4
