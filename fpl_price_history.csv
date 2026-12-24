@@ -139,9 +139,9 @@ id,web_name,team,price
 124,Groß,Brighton,6.4
 125,Georginio,Brighton,5.1
 126,O'Riley,Brighton,5.4
-127,Gomez,Brighton,5.0
+127,Gomez,Brighton,5.1
 128,Buonanotte,Brighton,5.0
-129,Ayari,Brighton,5.3
+129,Ayari,Brighton,5.2
 130,Wieffer,Brighton,4.8
 132,Howell,Brighton,4.5
 133,Watson,Brighton,5.0
@@ -206,7 +206,7 @@ id,web_name,team,price
 175,van Ewijk,Coventry City,3.8
 176,Dasilva,Coventry City,4.0
 177,Kesler-Hayden,Coventry City,3.9
-178,Bidwell,Coventry City,4.0
+178,Bidwell,Coventry City,3.9
 179,Latibeaudiere,Coventry City,3.9
 180,Woolfenden,Coventry City,3.9
 181,Brau,Coventry City,4.0
@@ -244,7 +244,7 @@ id,web_name,team,price
 206,Chadi Riad,Crystal Palace,4.3
 207,Mingueza,Crystal Palace,4.2
 208,Sarr,Crystal Palace,6.1
-210,Wharton,Crystal Palace,5.3
+210,Wharton,Crystal Palace,5.2
 211,Yeremy,Crystal Palace,5.5
 212,Hughes,Crystal Palace,4.2
 213,Lerma,Crystal Palace,4.8
@@ -626,7 +626,7 @@ id,web_name,team,price
 505,Spence,Spurs,4.5
 506,Udogie,Spurs,4.4
 507,Phillips,Spurs,4.5
-508,Davies,Spurs,3.9
+508,Davies,Spurs,3.8
 509,Byfield,Spurs,4.0
 510,Rowswell,Spurs,3.9
 511,Souza,Spurs,4.0
